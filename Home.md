@@ -16,3 +16,14 @@
 
 ## Ahora comienza a publicar tus anuncios de forma fácil y rápida
 ![](https://github.com/FelicianoDuran/Proyecto-Final-DAW/blob/master/Durauto/CapturasProyecto/insert.JPG)
+
+***
+
+
+## Si quieres hacer un contador que aumente tu número de publicaciones o se resten,  utiliza un disparador o trigger en la tabla de tus publicaciones
+![](https://github.com/FelicianoDuran/Proyecto-Final-DAW/blob/master/Durauto/CapturasProyecto/publicaiones_contador.png)
+![](https://github.com/FelicianoDuran/Proyecto-Final-DAW/blob/master/Durauto/CapturasProyecto/Triggers.png)
+
+***
+![](https://github.com/FelicianoDuran/Proyecto-Final-DAW/blob/master/Durauto/CapturasProyecto/db.JPG)
+
